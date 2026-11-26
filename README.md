@@ -1,4 +1,4 @@
-# HeatmapSharp 
+# HeatmapCSharp 
 
 A dotnet based image heat mapping helper built on ImageSharp
 
